@@ -2,28 +2,28 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: b9bb1b0
+  head: 77fc6ce
   archived: false
-  latestVersion: "@cloudflare/vite-plugin@2.0.0-rc.7"
-  latestRelease: "@cloudflare/vitest-plugin@1.10.1"
-  latestPrerelease: "@cloudflare/vite-plugin@2.0.0-rc.7"
-  collectedAt: 2026-11-30T11:03:54Z
+  latestVersion: "@cloudflare/vitest-plugin@1.10.2"
+  latestRelease: "@cloudflare/vitest-plugin@1.10.2"
+  latestPrerelease: "@cloudflare/vite-plugin@2.0.0-rc.8"
+  collectedAt: 2026-12-01T17:17:52Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-11-30
-  lastVersion: 2026-11-29
-  lastRelease: 2026-11-29
-  lastPrerelease: 2026-11-29
+  lastCommit: 2026-12-01
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 2026-12-01
 popularity:
-  star: 4763
+  star: 4773
   watcher: 77
-  fork: 1679
-  release: 3189
-  contributor: 663
-  pullRequest: 10627
+  fork: 1680
+  release: 3209
+  contributor: 664
+  pullRequest: 10649
   issue: 5270
 language:
-  TypeScript: 23773459
+  TypeScript: 23992143
   JavaScript: 265756
   Mustache: 59337
   HTML: 30446
@@ -37,74 +37,74 @@ language:
   WebAssembly: 629
   Astro: 158
   Lua: 34
-totalBytes: 24168022
+totalBytes: 24386706
 recent:
   last30d:
-    since: 2026-10-31
+    since: 2026-11-01
     release: 100
-    mergedPR: 267
-    openPR: 81
-    closedIssue: 74
-    openIssue: 65
-    commit: 209
+    mergedPR: 273
+    openPR: 72
+    closedIssue: 75
+    openIssue: 62
+    commit: 229
   last60d:
-    since: 2026-10-01
+    since: 2026-10-02
     release: 100
-    mergedPR: 528
-    openPR: 107
-    closedIssue: 173
-    openIssue: 117
-    commit: 457
+    mergedPR: 531
+    openPR: 96
+    closedIssue: 168
+    openIssue: 115
+    commit: 477
   last90d:
-    since: 2026-09-01
+    since: 2026-09-02
     release: 100
-    mergedPR: 815
-    openPR: 119
-    closedIssue: 276
-    openIssue: 144
-    commit: 786
+    mergedPR: 827
+    openPR: 111
+    closedIssue: 273
+    openIssue: 145
+    commit: 806
   last180d:
-    since: 2026-06-03
+    since: 2026-06-04
     release: 100
-    mergedPR: 1456
-    openPR: 143
-    closedIssue: 526
-    openIssue: 172
-    commit: 1385
+    mergedPR: 1469
+    openPR: 127
+    closedIssue: 525
+    openIssue: 173
+    commit: 1405
   last360d:
-    since: 2025-12-05
+    since: 2025-12-06
     release: 100
-    mergedPR: 2776
-    openPR: 150
-    closedIssue: 983
-    openIssue: 186
-    commit: 2697
+    mergedPR: 2792
+    openPR: 132
+    closedIssue: 982
+    openIssue: 187
+    commit: 2717
   last720d:
-    since: 2024-12-10
+    since: 2024-12-11
     release: 100
-    mergedPR: 4938
-    openPR: 150
-    closedIssue: 2077
-    openIssue: 209
-    commit: 4804
+    mergedPR: 4945
+    openPR: 132
+    closedIssue: 2071
+    openIssue: 210
+    commit: 4813
 total:
-  release: 3189
-  mergedPR: 8420
-  openPR: 150
-  closedIssue: 5039
-  openIssue: 231
-  commit: 9062
+  release: 3209
+  mergedPR: 8440
+  openPR: 132
+  closedIssue: 5038
+  openIssue: 232
+  commit: 9082
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-11-30T11:04:20Z
+collectedAt: 2026-12-01T17:18:18Z
 loc:
   TypeScript:
-    code: 680480
-    comments: 73031
-    blanks: 67263
-    files: 3834
+    code: 686110
+    comments: 73453
+    blanks: 67664
+    files: 3849
   Yaml:
-    code: 26051
+    code: 26057
     comments: 72
     blanks: 2016
     files: 2
@@ -114,7 +114,7 @@ loc:
     blanks: 2218
     files: 165
   Json:
-    code: 19921
+    code: 19914
     comments: 0
     blanks: 101
     files: 760
@@ -190,8 +190,8 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 40843
-    blanks: 26631
+    comments: 41087
+    blanks: 26829
     files: 186
   Text:
     code: 0
@@ -199,11 +199,11 @@ loc:
     blanks: 2
     files: 29
 total:
-  code: 764804
-  comments: 116774
-  blanks: 99582
-  files: 5386
+  code: 770433
+  comments: 117440
+  blanks: 100181
+  files: 5401
 ---
 
 ---
-{"id":462200228,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4bjJ2k","tag_name":"@cloudflare/autoconfig@0.14.0","target_commitish":"main","name":"@cloudflare/autoconfig@0.14.0","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-11-29T08:28:56Z","updated_at":"2026-11-29T08:29:54Z","published_at":"2026-11-29T08:29:54Z","assets":[],"body":"### Minor Changes\n\n- [#17164](https://github.com/cloudflare/workers-sdk/pull/17164) [`7072797`](https://github.com/cloudflare/workers-sdk/commit/7072797d13393c4f431c7c797f851f67442bd2ee) Thanks [@petebacondarwin](https://github.com/petebacondarwin)! - Create missing project files and install their tooling when autoconfig generates `cloudflare.config.ts`.\n\n  Projects get a local manifest and TypeScript config where needed, along with default `cf dev` and `cf build` scripts when those scripts are missing. Interactive setup asks before creating these files; non-interactive runs, such as CI, accept the additions without prompting. Existing scripts, compiler settings, and the project's choice of build tool are preserved, including Vite runners declared at the workspace root. New manifests set `\"type\": \"module\"` so Node loads `cloudflare.config.ts` without a module-type warning. Existing manifests keep their module type. Autoconfig reports when an explicit CommonJS package setting prevents it from writing a usable `cloudflare.config.ts`.\n\n  For static sites that serve the project root, autoconfig adds `node_modules`, `.cloudflare`, and the new configuration and package-manager files to `.assetsignore`. Wrangler's asset watcher, local asset serving, and build output skip directories according to those rules, which you can edit to include paths you want to serve. Local dev still follows directory symlinks, but does not revisit ancestor directories.\n\n  Builds do not support broken asset symlinks. A missing target fails the build unless `.assetsignore` excludes the link regardless of whether it points to a file or a directory.\n\n  `writeAssets` accepts an optional filter. It does not apply `.assetsignore` when no filter is provided. Wrangler uses the shared `createAssetsCopyFilter` helper to honor `.assetsignore` and preserve asset metadata in build output.\n\n- [#17234](https://github.com/cloudflare/workers-sdk/pull/17234) [`7217f26`](https://github.com/cloudflare/workers-sdk/commit/7217f26757df9e8f03b4212c40e9edab0c7b4f1d) Thanks [@petebacondarwin](https://github.com/petebacondarwin)! - Share scaffolded asset ignore patterns and support fallback filtering for static Build Output.\n\n  Consumers can pass the scaffolded rules as fallback patterns to `createAssetsCopyFilter` and supply the resulting filter to `writeAssets`. Fallbacks apply only when `.assetsignore` is missing, and `writeAssets` can report skipped entries through `onSkip` without modifying the source tree.\n\n- [#17222](https://github.com/cloudflare/workers-sdk/pull/17222) [`89bc2d5`](https://github.com/cloudflare/workers-sdk/commit/89bc2d562ee0fb30f70e0577e338a8234d503fcb) Thanks [@edmundhung](https://github.com/edmundhung)! - Move the `convertWranglerConfig` entry point to `@cloudflare/autoconfig/wrangler-to-cf`\n\n  Import `convertWranglerConfig` from `@cloudflare/autoconfig/wrangler-to-cf` instead of `@cloudflare/codemods/wrangler-to-cf`. The `wrangler-to-cf` codemod works as before.\n\n### Patch Changes\n\n- Updated dependencies [[`7072797`](https://github.com/cloudflare/workers-sdk/commit/7072797d13393c4f431c7c797f851f67442bd2ee), [`89bc2d5`](https://github.com/cloudflare/workers-sdk/commit/89bc2d562ee0fb30f70e0577e338a8234d503fcb), [`7217f26`](https://github.com/cloudflare/workers-sdk/commit/7217f26757df9e8f03b4212c40e9edab0c7b4f1d)]:\n  - @cloudflare/cli-shared-helpers@0.4.0\n  - @cloudflare/workers-utils@0.59.0\n  - @cloudflare/config@1.0.0-rc.5"}
+{"id":464713614,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4bsveO","tag_name":"@cloudflare/pages-functions@0.1.16","target_commitish":"main","name":"@cloudflare/pages-functions@0.1.16","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-01T12:03:40Z","updated_at":"2026-12-01T12:04:47Z","published_at":"2026-12-01T12:04:47Z","assets":[],"body":"### Patch Changes\n\n- [#17284](https://github.com/cloudflare/workers-sdk/pull/17284) [`5b6e6bf`](https://github.com/cloudflare/workers-sdk/commit/5b6e6bf27a5f3e2d5e16c09b7185f906bc55e7b4) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-11-29\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured."}

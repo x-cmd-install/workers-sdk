@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/462200228",
-  "assets_url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/462200228/assets",
-  "upload_url": "https://uploads.github.com/repos/cloudflare/workers-sdk/releases/462200228/assets{?name,label}",
-  "html_url": "https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/autoconfig%400.14.0",
-  "id": 462200228,
+  "url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/464713614",
+  "assets_url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/464713614/assets",
+  "upload_url": "https://uploads.github.com/repos/cloudflare/workers-sdk/releases/464713614/assets{?name,label}",
+  "html_url": "https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/pages-functions%400.1.16",
+  "id": 464713614,
   "author": {
     "login": "workers-devprod",
     "id": 116369605,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOGW5OAc4bjJ2k",
-  "tag_name": "@cloudflare/autoconfig@0.14.0",
+  "node_id": "RE_kwDOGW5OAc4bsveO",
+  "tag_name": "@cloudflare/pages-functions@0.1.16",
   "target_commitish": "main",
-  "name": "@cloudflare/autoconfig@0.14.0",
+  "name": "@cloudflare/pages-functions@0.1.16",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-11-29T08:28:56Z",
-  "updated_at": "2026-11-29T08:29:54Z",
-  "published_at": "2026-11-29T08:29:54Z",
+  "created_at": "2026-12-01T12:03:40Z",
+  "updated_at": "2026-12-01T12:04:47Z",
+  "published_at": "2026-12-01T12:04:47Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/cloudflare/workers-sdk/tarball/@cloudflare/autoconfig@0.14.0",
-  "zipball_url": "https://api.github.com/repos/cloudflare/workers-sdk/zipball/@cloudflare/autoconfig@0.14.0",
-  "body": "### Minor Changes\n\n- [#17164](https://github.com/cloudflare/workers-sdk/pull/17164) [`7072797`](https://github.com/cloudflare/workers-sdk/commit/7072797d13393c4f431c7c797f851f67442bd2ee) Thanks [@petebacondarwin](https://github.com/petebacondarwin)! - Create missing project files and install their tooling when autoconfig generates `cloudflare.config.ts`.\n\n  Projects get a local manifest and TypeScript config where needed, along with default `cf dev` and `cf build` scripts when those scripts are missing. Interactive setup asks before creating these files; non-interactive runs, such as CI, accept the additions without prompting. Existing scripts, compiler settings, and the project's choice of build tool are preserved, including Vite runners declared at the workspace root. New manifests set `\"type\": \"module\"` so Node loads `cloudflare.config.ts` without a module-type warning. Existing manifests keep their module type. Autoconfig reports when an explicit CommonJS package setting prevents it from writing a usable `cloudflare.config.ts`.\n\n  For static sites that serve the project root, autoconfig adds `node_modules`, `.cloudflare`, and the new configuration and package-manager files to `.assetsignore`. Wrangler's asset watcher, local asset serving, and build output skip directories according to those rules, which you can edit to include paths you want to serve. Local dev still follows directory symlinks, but does not revisit ancestor directories.\n\n  Builds do not support broken asset symlinks. A missing target fails the build unless `.assetsignore` excludes the link regardless of whether it points to a file or a directory.\n\n  `writeAssets` accepts an optional filter. It does not apply `.assetsignore` when no filter is provided. Wrangler uses the shared `createAssetsCopyFilter` helper to honor `.assetsignore` and preserve asset metadata in build output.\n\n- [#17234](https://github.com/cloudflare/workers-sdk/pull/17234) [`7217f26`](https://github.com/cloudflare/workers-sdk/commit/7217f26757df9e8f03b4212c40e9edab0c7b4f1d) Thanks [@petebacondarwin](https://github.com/petebacondarwin)! - Share scaffolded asset ignore patterns and support fallback filtering for static Build Output.\n\n  Consumers can pass the scaffolded rules as fallback patterns to `createAssetsCopyFilter` and supply the resulting filter to `writeAssets`. Fallbacks apply only when `.assetsignore` is missing, and `writeAssets` can report skipped entries through `onSkip` without modifying the source tree.\n\n- [#17222](https://github.com/cloudflare/workers-sdk/pull/17222) [`89bc2d5`](https://github.com/cloudflare/workers-sdk/commit/89bc2d562ee0fb30f70e0577e338a8234d503fcb) Thanks [@edmundhung](https://github.com/edmundhung)! - Move the `convertWranglerConfig` entry point to `@cloudflare/autoconfig/wrangler-to-cf`\n\n  Import `convertWranglerConfig` from `@cloudflare/autoconfig/wrangler-to-cf` instead of `@cloudflare/codemods/wrangler-to-cf`. The `wrangler-to-cf` codemod works as before.\n\n### Patch Changes\n\n- Updated dependencies [[`7072797`](https://github.com/cloudflare/workers-sdk/commit/7072797d13393c4f431c7c797f851f67442bd2ee), [`89bc2d5`](https://github.com/cloudflare/workers-sdk/commit/89bc2d562ee0fb30f70e0577e338a8234d503fcb), [`7217f26`](https://github.com/cloudflare/workers-sdk/commit/7217f26757df9e8f03b4212c40e9edab0c7b4f1d)]:\n  - @cloudflare/cli-shared-helpers@0.4.0\n  - @cloudflare/workers-utils@0.59.0\n  - @cloudflare/config@1.0.0-rc.5"
+  "tarball_url": "https://api.github.com/repos/cloudflare/workers-sdk/tarball/@cloudflare/pages-functions@0.1.16",
+  "zipball_url": "https://api.github.com/repos/cloudflare/workers-sdk/zipball/@cloudflare/pages-functions@0.1.16",
+  "body": "### Patch Changes\n\n- [#17284](https://github.com/cloudflare/workers-sdk/pull/17284) [`5b6e6bf`](https://github.com/cloudflare/workers-sdk/commit/5b6e6bf27a5f3e2d5e16c09b7185f906bc55e7b4) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-11-29\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured."
 }
