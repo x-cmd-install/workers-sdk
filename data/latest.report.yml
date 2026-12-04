@@ -2,29 +2,29 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: 2e19c17
+  head: 08a05ac
   archived: false
-  latestVersion: "@cloudflare/vitest-plugin@1.10.2"
-  latestRelease: "@cloudflare/vitest-plugin@1.10.2"
-  latestPrerelease: "@cloudflare/vite-plugin@2.0.0-rc.8"
-  collectedAt: 2026-12-03T00:14:37Z
+  latestVersion: "@cloudflare/vitest-plugin@1.10.3"
+  latestRelease: "@cloudflare/vitest-plugin@1.10.3"
+  latestPrerelease: "miniflare@5.20261201.0-beta"
+  collectedAt: 2026-12-04T02:25:15Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-12-02
-  lastVersion: 2026-12-01
-  lastRelease: 2026-12-01
-  lastPrerelease: 2026-12-01
+  lastCommit: 2026-12-03
+  lastVersion: 2026-12-03
+  lastRelease: 2026-12-03
+  lastPrerelease: 2026-12-03
 popularity:
-  star: 4776
+  star: 4780
   watcher: 77
-  fork: 1683
-  release: 3209
-  contributor: 666
-  pullRequest: 10666
-  issue: 5279
+  fork: 1682
+  release: 3234
+  contributor: 669
+  pullRequest: 10684
+  issue: 5288
 language:
-  TypeScript: 24064282
-  JavaScript: 265756
+  TypeScript: 24117373
+  JavaScript: 265863
   Mustache: 59337
   HTML: 30446
   CSS: 11263
@@ -37,74 +37,74 @@ language:
   WebAssembly: 629
   Astro: 158
   Lua: 34
-totalBytes: 24458845
+totalBytes: 24512043
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 100
-    mergedPR: 255
+    mergedPR: 259
     openPR: 67
-    closedIssue: 76
-    openIssue: 60
-    commit: 240
+    closedIssue: 75
+    openIssue: 68
+    commit: 248
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 100
-    mergedPR: 535
-    openPR: 96
+    mergedPR: 544
+    openPR: 94
     closedIssue: 171
-    openIssue: 117
-    commit: 488
+    openIssue: 125
+    commit: 496
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 100
-    mergedPR: 816
-    openPR: 111
-    closedIssue: 274
-    openIssue: 146
-    commit: 817
+    mergedPR: 827
+    openPR: 109
+    closedIssue: 273
+    openIssue: 154
+    commit: 825
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 100
-    mergedPR: 1464
-    openPR: 126
+    mergedPR: 1477
+    openPR: 124
     closedIssue: 528
-    openIssue: 173
-    commit: 1416
+    openIssue: 182
+    commit: 1424
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 100
-    mergedPR: 2788
-    openPR: 130
-    closedIssue: 985
-    openIssue: 187
-    commit: 2728
+    mergedPR: 2796
+    openPR: 128
+    closedIssue: 983
+    openIssue: 196
+    commit: 2736
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 100
-    mergedPR: 4945
-    openPR: 130
-    closedIssue: 2072
-    openIssue: 211
-    commit: 4802
+    mergedPR: 4959
+    openPR: 128
+    closedIssue: 2070
+    openIssue: 220
+    commit: 4806
 total:
-  release: 3209
-  mergedPR: 8452
-  openPR: 130
+  release: 3234
+  mergedPR: 8466
+  openPR: 128
   closedIssue: 5046
-  openIssue: 233
-  commit: 9093
+  openIssue: 242
+  commit: 9101
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-03T00:15:05Z
+collectedAt: 2026-12-04T02:25:38Z
 loc:
   TypeScript:
-    code: 688180
-    comments: 73578
-    blanks: 67794
-    files: 3855
+    code: 689694
+    comments: 73636
+    blanks: 67895
+    files: 3860
   Yaml:
-    code: 26057
+    code: 26071
     comments: 72
     blanks: 2016
     files: 2
@@ -119,10 +119,10 @@ loc:
     blanks: 101
     files: 760
   JavaScript:
-    code: 7703
+    code: 7708
     comments: 1630
     blanks: 914
-    files: 220
+    files: 221
   Html:
     code: 1019
     comments: 7
@@ -190,8 +190,8 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 41087
-    blanks: 26829
+    comments: 41312
+    blanks: 27001
     files: 186
   Text:
     code: 0
@@ -199,11 +199,11 @@ loc:
     blanks: 2
     files: 29
 total:
-  code: 772503
-  comments: 117565
-  blanks: 100311
-  files: 5407
+  code: 774036
+  comments: 117848
+  blanks: 100584
+  files: 5413
 ---
 
 ---
-{"id":464713614,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4bsveO","tag_name":"@cloudflare/pages-functions@0.1.16","target_commitish":"main","name":"@cloudflare/pages-functions@0.1.16","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-01T12:03:40Z","updated_at":"2026-12-01T12:04:47Z","published_at":"2026-12-01T12:04:47Z","assets":[],"body":"### Patch Changes\n\n- [#17284](https://github.com/cloudflare/workers-sdk/pull/17284) [`5b6e6bf`](https://github.com/cloudflare/workers-sdk/commit/5b6e6bf27a5f3e2d5e16c09b7185f906bc55e7b4) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-11-29\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured."}
+{"id":468282996,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4b6W50","tag_name":"@cloudflare/vitest-plugin@1.10.3","target_commitish":"main","name":"@cloudflare/vitest-plugin@1.10.3","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-03T20:05:17Z","updated_at":"2026-12-03T20:06:32Z","published_at":"2026-12-03T20:06:32Z","assets":[],"body":"### Patch Changes\n\n- [#17334](https://github.com/cloudflare/workers-sdk/pull/17334) [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-12-01\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.\n\n- Updated dependencies [[`8a8df5c`](https://github.com/cloudflare/workers-sdk/commit/8a8df5cef5b970d6299ba147e63fe09df5117f92), [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e), [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e), [`77a77a1`](https://github.com/cloudflare/workers-sdk/commit/77a77a1200a53127f49ac37aaa5cd95f9f15cd36), [`1f95502`](https://github.com/cloudflare/workers-sdk/commit/1f955020e26e3ec7934d49587b8df21c0544bd62), [`1f95502`](https://github.com/cloudflare/workers-sdk/commit/1f955020e26e3ec7934d49587b8df21c0544bd62), [`9df88dc`](https://github.com/cloudflare/workers-sdk/commit/9df88dc2d2ef5351070b5b0cedb06f5c0121bb13)]:\n  - miniflare@5.20261201.0-beta"}
