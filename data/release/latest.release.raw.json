@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/468282996",
-  "assets_url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/468282996/assets",
-  "upload_url": "https://uploads.github.com/repos/cloudflare/workers-sdk/releases/468282996/assets{?name,label}",
-  "html_url": "https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/vitest-plugin%401.10.3",
-  "id": 468282996,
+  "url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/469523548",
+  "assets_url": "https://api.github.com/repos/cloudflare/workers-sdk/releases/469523548/assets",
+  "upload_url": "https://uploads.github.com/repos/cloudflare/workers-sdk/releases/469523548/assets{?name,label}",
+  "html_url": "https://github.com/cloudflare/workers-sdk/releases/tag/%40cloudflare/vite-plugin%401.72.1",
+  "id": 469523548,
   "author": {
     "login": "workers-devprod",
     "id": 116369605,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOGW5OAc4b6W50",
-  "tag_name": "@cloudflare/vitest-plugin@1.10.3",
+  "node_id": "RE_kwDOGW5OAc4b_Fxc",
+  "tag_name": "@cloudflare/vite-plugin@1.72.1",
   "target_commitish": "main",
-  "name": "@cloudflare/vitest-plugin@1.10.3",
+  "name": "@cloudflare/vite-plugin@1.72.1",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-03T20:05:17Z",
-  "updated_at": "2026-12-03T20:06:32Z",
-  "published_at": "2026-12-03T20:06:32Z",
+  "created_at": "2026-12-04T17:58:28Z",
+  "updated_at": "2026-12-04T17:58:31Z",
+  "published_at": "2026-12-04T17:58:31Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/cloudflare/workers-sdk/tarball/@cloudflare/vitest-plugin@1.10.3",
-  "zipball_url": "https://api.github.com/repos/cloudflare/workers-sdk/zipball/@cloudflare/vitest-plugin@1.10.3",
-  "body": "### Patch Changes\n\n- [#17334](https://github.com/cloudflare/workers-sdk/pull/17334) [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-12-01\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.\n\n- Updated dependencies [[`8a8df5c`](https://github.com/cloudflare/workers-sdk/commit/8a8df5cef5b970d6299ba147e63fe09df5117f92), [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e), [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e), [`77a77a1`](https://github.com/cloudflare/workers-sdk/commit/77a77a1200a53127f49ac37aaa5cd95f9f15cd36), [`1f95502`](https://github.com/cloudflare/workers-sdk/commit/1f955020e26e3ec7934d49587b8df21c0544bd62), [`1f95502`](https://github.com/cloudflare/workers-sdk/commit/1f955020e26e3ec7934d49587b8df21c0544bd62), [`9df88dc`](https://github.com/cloudflare/workers-sdk/commit/9df88dc2d2ef5351070b5b0cedb06f5c0121bb13)]:\n  - miniflare@5.20261201.0-beta"
+  "tarball_url": "https://api.github.com/repos/cloudflare/workers-sdk/tarball/@cloudflare/vite-plugin@1.72.1",
+  "zipball_url": "https://api.github.com/repos/cloudflare/workers-sdk/zipball/@cloudflare/vite-plugin@1.72.1",
+  "body": "### Patch Changes\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Bump `ws` to 8.23.1 to address GHSA-37g9-w4hg-h9qr\n\n  [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) (high severity) reports a memory-exhaustion DoS in `ws@>=8.0.0 <8.23.0`: a malicious peer can flood the other side with ping frames while not reading, forcing it to buffer the automatic pong replies until the process runs out of memory. The plugin pins `ws` exactly, so this updates it to the patched 8.23.1.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Forward HTTP responses to rejected WebSocket upgrades in `vite dev` and `vite preview`\n\n  Previously, the connection could close before clients received an HTTP response. When Vite receives a rejection response from the local Workers runtime, it now sends the status code, headers, and body to the client before closing the connection.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Apply the headers of every `_headers` block for a repeated Workers Static Assets path\n\n  Workers Static Assets local development now merges repeated path blocks like production: repeated header names are combined in file order, and `!` unsets are applied before all assignments for that path, even when the unset appears in a later block.\n\n  When multiple distinct paths match a request, local development now applies those rules in sorted path-key order rather than file order, matching the production deploy pipeline. This also applies to the experimental `_headers` support in Vite dev, so it agrees with Vite preview.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Update to the December 3 Workers SDK release\n\n  The plugin now uses Wrangler 4.171.0 (and requires at least that version as a peer dependency), Miniflare 5.20261201.0-beta with workerd 1.20261201.1, and `@cloudflare/workers-utils` 0.61.0. This brings in the 2026-12-01 compatibility date, local Workflow `create()` and `createBatch()` errors that match production, and the `Content-Encoding` and connection cleanup fixes for rejected WebSocket upgrades."
 }

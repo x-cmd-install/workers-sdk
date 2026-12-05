@@ -2,28 +2,28 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: 08a05ac
+  head: 4e2992a
   archived: false
-  latestVersion: "@cloudflare/vitest-plugin@1.10.3"
-  latestRelease: "@cloudflare/vitest-plugin@1.10.3"
+  latestVersion: "@cloudflare/vite-plugin@1.72.1"
+  latestRelease: "@cloudflare/vite-plugin@1.72.1"
   latestPrerelease: "miniflare@5.20261201.0-beta"
-  collectedAt: 2026-12-04T02:25:15Z
+  collectedAt: 2026-12-05T09:06:21Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-12-03
-  lastVersion: 2026-12-03
-  lastRelease: 2026-12-03
+  lastCommit: 2026-12-04
+  lastVersion: 2026-12-04
+  lastRelease: 2026-12-04
   lastPrerelease: 2026-12-03
 popularity:
-  star: 4780
+  star: 4782
   watcher: 77
-  fork: 1682
-  release: 3234
-  contributor: 669
-  pullRequest: 10684
-  issue: 5288
+  fork: 1683
+  release: 3235
+  contributor: 670
+  pullRequest: 10697
+  issue: 5291
 language:
-  TypeScript: 24117373
+  TypeScript: 24224526
   JavaScript: 265863
   Mustache: 59337
   HTML: 30446
@@ -37,76 +37,76 @@ language:
   WebAssembly: 629
   Astro: 158
   Lua: 34
-totalBytes: 24512043
+totalBytes: 24619196
 recent:
   last30d:
-    since: 2026-11-04
+    since: 2026-11-05
     release: 100
-    mergedPR: 259
-    openPR: 67
-    closedIssue: 75
-    openIssue: 68
-    commit: 248
+    mergedPR: 261
+    openPR: 63
+    closedIssue: 70
+    openIssue: 70
+    commit: 260
   last60d:
-    since: 2026-10-05
+    since: 2026-10-06
     release: 100
-    mergedPR: 544
-    openPR: 94
-    closedIssue: 171
-    openIssue: 125
-    commit: 496
+    mergedPR: 549
+    openPR: 89
+    closedIssue: 167
+    openIssue: 127
+    commit: 508
   last90d:
-    since: 2026-09-05
+    since: 2026-09-06
     release: 100
-    mergedPR: 827
-    openPR: 109
-    closedIssue: 273
-    openIssue: 154
-    commit: 825
+    mergedPR: 833
+    openPR: 106
+    closedIssue: 269
+    openIssue: 157
+    commit: 837
   last180d:
-    since: 2026-06-07
+    since: 2026-06-08
     release: 100
-    mergedPR: 1477
-    openPR: 124
+    mergedPR: 1482
+    openPR: 121
     closedIssue: 528
-    openIssue: 182
-    commit: 1424
+    openIssue: 183
+    commit: 1436
   last360d:
-    since: 2025-12-09
+    since: 2025-12-10
     release: 100
-    mergedPR: 2796
-    openPR: 128
-    closedIssue: 983
-    openIssue: 196
-    commit: 2736
+    mergedPR: 2802
+    openPR: 124
+    closedIssue: 980
+    openIssue: 197
+    commit: 2748
   last720d:
-    since: 2024-12-14
+    since: 2024-12-15
     release: 100
-    mergedPR: 4959
-    openPR: 128
+    mergedPR: 4973
+    openPR: 124
     closedIssue: 2070
-    openIssue: 220
-    commit: 4806
+    openIssue: 221
+    commit: 4818
 total:
-  release: 3234
-  mergedPR: 8466
-  openPR: 128
-  closedIssue: 5046
-  openIssue: 242
-  commit: 9101
+  release: 3235
+  mergedPR: 8480
+  openPR: 124
+  closedIssue: 5048
+  openIssue: 243
+  commit: 9113
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-04T02:25:38Z
+collectedAt: 2026-12-05T09:06:47Z
 loc:
   TypeScript:
-    code: 689694
-    comments: 73636
-    blanks: 67895
-    files: 3860
+    code: 692581
+    comments: 73910
+    blanks: 68149
+    files: 3872
   Yaml:
-    code: 26071
-    comments: 72
-    blanks: 2016
+    code: 26049
+    comments: 70
+    blanks: 2015
     files: 2
   Tsx:
     code: 25996
@@ -114,7 +114,7 @@ loc:
     blanks: 2218
     files: 165
   Json:
-    code: 19914
+    code: 19923
     comments: 0
     blanks: 101
     files: 760
@@ -190,8 +190,8 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 41312
-    blanks: 27001
+    comments: 41317
+    blanks: 27003
     files: 186
   Text:
     code: 0
@@ -199,11 +199,11 @@ loc:
     blanks: 2
     files: 29
 total:
-  code: 774036
-  comments: 117848
-  blanks: 100584
-  files: 5413
+  code: 776910
+  comments: 118125
+  blanks: 100839
+  files: 5425
 ---
 
 ---
-{"id":468282996,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4b6W50","tag_name":"@cloudflare/vitest-plugin@1.10.3","target_commitish":"main","name":"@cloudflare/vitest-plugin@1.10.3","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-03T20:05:17Z","updated_at":"2026-12-03T20:06:32Z","published_at":"2026-12-03T20:06:32Z","assets":[],"body":"### Patch Changes\n\n- [#17334](https://github.com/cloudflare/workers-sdk/pull/17334) [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-12-01\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.\n\n- Updated dependencies [[`8a8df5c`](https://github.com/cloudflare/workers-sdk/commit/8a8df5cef5b970d6299ba147e63fe09df5117f92), [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e), [`265616b`](https://github.com/cloudflare/workers-sdk/commit/265616b3d5df034f0ee53faa7a8cb6279e349f6e), [`77a77a1`](https://github.com/cloudflare/workers-sdk/commit/77a77a1200a53127f49ac37aaa5cd95f9f15cd36), [`1f95502`](https://github.com/cloudflare/workers-sdk/commit/1f955020e26e3ec7934d49587b8df21c0544bd62), [`1f95502`](https://github.com/cloudflare/workers-sdk/commit/1f955020e26e3ec7934d49587b8df21c0544bd62), [`9df88dc`](https://github.com/cloudflare/workers-sdk/commit/9df88dc2d2ef5351070b5b0cedb06f5c0121bb13)]:\n  - miniflare@5.20261201.0-beta"}
+{"id":469523548,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4b_Fxc","tag_name":"@cloudflare/vite-plugin@1.72.1","target_commitish":"main","name":"@cloudflare/vite-plugin@1.72.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-04T17:58:28Z","updated_at":"2026-12-04T17:58:31Z","published_at":"2026-12-04T17:58:31Z","assets":[],"body":"### Patch Changes\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Bump `ws` to 8.23.1 to address GHSA-37g9-w4hg-h9qr\n\n  [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) (high severity) reports a memory-exhaustion DoS in `ws@>=8.0.0 <8.23.0`: a malicious peer can flood the other side with ping frames while not reading, forcing it to buffer the automatic pong replies until the process runs out of memory. The plugin pins `ws` exactly, so this updates it to the patched 8.23.1.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Forward HTTP responses to rejected WebSocket upgrades in `vite dev` and `vite preview`\n\n  Previously, the connection could close before clients received an HTTP response. When Vite receives a rejection response from the local Workers runtime, it now sends the status code, headers, and body to the client before closing the connection.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Apply the headers of every `_headers` block for a repeated Workers Static Assets path\n\n  Workers Static Assets local development now merges repeated path blocks like production: repeated header names are combined in file order, and `!` unsets are applied before all assignments for that path, even when the unset appears in a later block.\n\n  When multiple distinct paths match a request, local development now applies those rules in sorted path-key order rather than file order, matching the production deploy pipeline. This also applies to the experimental `_headers` support in Vite dev, so it agrees with Vite preview.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Update to the December 3 Workers SDK release\n\n  The plugin now uses Wrangler 4.171.0 (and requires at least that version as a peer dependency), Miniflare 5.20261201.0-beta with workerd 1.20261201.1, and `@cloudflare/workers-utils` 0.61.0. This brings in the 2026-12-01 compatibility date, local Workflow `create()` and `createBatch()` errors that match production, and the `Content-Encoding` and connection cleanup fixes for rejected WebSocket upgrades."}
