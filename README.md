@@ -14,14 +14,14 @@ x install workers-sdk
 
 ## Code insight
 
-Total: **772,757** lines of code across **5008** files in the top 5 languages.
+Total: **775,631** lines of code across **5020** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 689,694 | 73,636 | 67,895 | 3860 |
-| Yaml | 26,071 | 72 | 2,016 | 2 |
+| TypeScript | 692,581 | 73,910 | 68,149 | 3872 |
+| Yaml | 26,049 | 70 | 2,015 | 2 |
 | Tsx | 25,996 | 981 | 2,218 | 165 |
-| Json | 19,914 | 0 | 101 | 760 |
+| Json | 19,923 | 0 | 101 | 760 |
 | JavaScript | 7,708 | 1,630 | 914 | 221 |
 
 ## Source
@@ -32,27 +32,27 @@ Total: **772,757** lines of code across **5008** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `@cloudflare/vitest-plugin@1.10.3` (2026-12-03)
-- **Last commit**: 2026-12-03
+- **Latest**: `@cloudflare/vite-plugin@1.72.1` (2026-12-04)
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 4,780 · **Forks**: 1,682 · **Open issues**: 5,288 · **Contributors**: 669
+- **Stars**: 4,782 · **Forks**: 1,683 · **Open issues**: 5,291 · **Contributors**: 670
 
 ## Totals (cumulative)
 
-- **Releases**: 3234 · **Merged PRs**: 8466 · **Open PRs**: 128 · **Closed issues**: 5046 · **Open issues**: 242 · **Commits**: 9101
+- **Releases**: 3235 · **Merged PRs**: 8480 · **Open PRs**: 124 · **Closed issues**: 5048 · **Open issues**: 243 · **Commits**: 9113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 100 | 259 | 67 | 75 | 68 | 248 |
-| last60d | 2026-10-05 | 100 | 544 | 94 | 171 | 125 | 496 |
-| 90d | 2026-09-05 | 100 | 827 | 109 | 273 | 154 | 825 |
-| last180d | 2026-06-07 | 100 | 1477 | 124 | 528 | 182 | 1424 |
-| 360d | 2025-12-09 | 100 | 2796 | 128 | 983 | 196 | 2736 |
-| last720d | 2024-12-14 | 100 | 4959 | 128 | 2070 | 220 | 4806 |
+| 30d | 2026-11-05 | 100 | 261 | 63 | 70 | 70 | 260 |
+| last60d | 2026-10-06 | 100 | 549 | 89 | 167 | 127 | 508 |
+| 90d | 2026-09-06 | 100 | 833 | 106 | 269 | 157 | 837 |
+| last180d | 2026-06-08 | 100 | 1482 | 121 | 528 | 183 | 1436 |
+| 360d | 2025-12-10 | 100 | 2802 | 124 | 980 | 197 | 2748 |
+| last720d | 2024-12-15 | 100 | 4973 | 124 | 2070 | 221 | 4818 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:25:43Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:06:53Z._
