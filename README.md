@@ -37,22 +37,22 @@ Total: **775,631** lines of code across **5020** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,782 · **Forks**: 1,683 · **Open issues**: 5,291 · **Contributors**: 670
+- **Stars**: 4,785 · **Forks**: 1,685 · **Open issues**: 5,294 · **Contributors**: 670
 
 ## Totals (cumulative)
 
-- **Releases**: 3235 · **Merged PRs**: 8480 · **Open PRs**: 124 · **Closed issues**: 5048 · **Open issues**: 243 · **Commits**: 9113
+- **Releases**: 3235 · **Merged PRs**: 8480 · **Open PRs**: 131 · **Closed issues**: 5048 · **Open issues**: 246 · **Commits**: 9113
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 100 | 261 | 63 | 70 | 70 | 260 |
-| last60d | 2026-10-06 | 100 | 549 | 89 | 167 | 127 | 508 |
-| 90d | 2026-09-06 | 100 | 833 | 106 | 269 | 157 | 837 |
-| last180d | 2026-06-08 | 100 | 1482 | 121 | 528 | 183 | 1436 |
-| 360d | 2025-12-10 | 100 | 2802 | 124 | 980 | 197 | 2748 |
-| last720d | 2024-12-15 | 100 | 4973 | 124 | 2070 | 221 | 4818 |
+| 30d | 2026-11-06 | 100 | 251 | 66 | 69 | 72 | 0 |
+| last60d | 2026-10-07 | 100 | 542 | 96 | 163 | 130 | 0 |
+| 90d | 2026-09-07 | 100 | 821 | 112 | 265 | 160 | 0 |
+| last180d | 2026-06-09 | 100 | 1474 | 128 | 525 | 186 | 0 |
+| 360d | 2025-12-11 | 100 | 2787 | 131 | 978 | 200 | 0 |
+| last720d | 2024-12-16 | 100 | 4965 | 131 | 2070 | 224 | 4818 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:06:53Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:22:49Z._
