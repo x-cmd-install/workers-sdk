@@ -2,26 +2,26 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: 4e2992a
+  head: b6987df
   archived: false
   latestVersion: "@cloudflare/vite-plugin@1.72.1"
   latestRelease: "@cloudflare/vite-plugin@1.72.1"
   latestPrerelease: "miniflare@5.20261201.0-beta"
-  collectedAt: 2026-12-06T08:22:19Z
+  collectedAt: 2026-12-07T09:29:08Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-12-04
+  lastCommit: 2026-12-07
   lastVersion: 2026-12-04
   lastRelease: 2026-12-04
   lastPrerelease: 2026-12-03
 popularity:
-  star: 4785
+  star: 4788
   watcher: 77
   fork: 1685
   release: 3235
   contributor: 670
-  pullRequest: 10705
-  issue: 5294
+  pullRequest: 10706
+  issue: 5295
 language:
   TypeScript: 24224526
   JavaScript: 265863
@@ -40,71 +40,71 @@ language:
 totalBytes: 24619196
 recent:
   last30d:
-    since: 2026-11-06
+    since: 2026-11-07
     release: 100
-    mergedPR: 251
-    openPR: 66
-    closedIssue: 69
+    mergedPR: 254
+    openPR: 61
+    closedIssue: 68
     openIssue: 72
-    commit: 0
+    commit: 203
   last60d:
-    since: 2026-10-07
+    since: 2026-10-08
     release: 100
-    mergedPR: 542
-    openPR: 96
-    closedIssue: 163
-    openIssue: 130
-    commit: 0
+    mergedPR: 532
+    openPR: 90
+    closedIssue: 159
+    openIssue: 131
+    commit: 449
   last90d:
-    since: 2026-09-07
+    since: 2026-09-08
     release: 100
-    mergedPR: 821
-    openPR: 112
-    closedIssue: 265
-    openIssue: 160
-    commit: 0
+    mergedPR: 819
+    openPR: 108
+    closedIssue: 263
+    openIssue: 161
+    commit: 774
   last180d:
-    since: 2026-06-09
+    since: 2026-06-10
     release: 100
-    mergedPR: 1474
-    openPR: 128
-    closedIssue: 525
-    openIssue: 186
-    commit: 0
+    mergedPR: 1478
+    openPR: 124
+    closedIssue: 519
+    openIssue: 187
+    commit: 1397
   last360d:
-    since: 2025-12-11
+    since: 2025-12-12
     release: 100
     mergedPR: 2787
-    openPR: 131
-    closedIssue: 978
-    openIssue: 200
-    commit: 0
+    openPR: 127
+    closedIssue: 974
+    openIssue: 201
+    commit: 2708
   last720d:
-    since: 2024-12-16
+    since: 2024-12-17
     release: 100
-    mergedPR: 4965
-    openPR: 131
-    closedIssue: 2070
-    openIssue: 224
-    commit: 4818
+    mergedPR: 4966
+    openPR: 127
+    closedIssue: 2067
+    openIssue: 225
+    commit: 4817
 total:
   release: 3235
-  mergedPR: 8480
-  openPR: 131
+  mergedPR: 8485
+  openPR: 127
   closedIssue: 5048
-  openIssue: 246
-  commit: 9113
+  openIssue: 247
+  commit: 9118
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-06T08:22:45Z
+collectedAt: 2026-12-07T09:29:35Z
 loc:
   TypeScript:
-    code: 692581
-    comments: 73910
-    blanks: 68149
+    code: 692706
+    comments: 73964
+    blanks: 68171
     files: 3872
   Yaml:
-    code: 26049
+    code: 26050
     comments: 70
     blanks: 2015
     files: 2
@@ -190,7 +190,7 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 41317
+    comments: 41318
     blanks: 27003
     files: 186
   Text:
@@ -199,9 +199,9 @@ loc:
     blanks: 2
     files: 29
 total:
-  code: 776910
-  comments: 118125
-  blanks: 100839
+  code: 777036
+  comments: 118180
+  blanks: 100861
   files: 5425
 ---
 
