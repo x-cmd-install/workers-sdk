@@ -2,29 +2,29 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: b6987df
+  head: ed127d7
   archived: false
-  latestVersion: "@cloudflare/vite-plugin@1.72.1"
-  latestRelease: "@cloudflare/vite-plugin@1.72.1"
-  latestPrerelease: "miniflare@5.20261201.0-beta"
-  collectedAt: 2026-12-07T09:29:08Z
+  latestVersion: "wrangler@4.171.1"
+  latestRelease: "wrangler@4.171.1"
+  latestPrerelease: "@cloudflare/vite-plugin@2.0.0-rc.10"
+  collectedAt: 2026-12-08T13:28:13Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-12-07
-  lastVersion: 2026-12-04
-  lastRelease: 2026-12-04
-  lastPrerelease: 2026-12-03
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-07
+  lastRelease: 2026-12-07
+  lastPrerelease: 2026-12-07
 popularity:
-  star: 4788
-  watcher: 77
-  fork: 1685
-  release: 3235
-  contributor: 670
-  pullRequest: 10706
-  issue: 5295
+  star: 4790
+  watcher: 76
+  fork: 1689
+  release: 3255
+  contributor: 672
+  pullRequest: 10752
+  issue: 5299
 language:
-  TypeScript: 24224526
-  JavaScript: 265863
+  TypeScript: 24300581
+  JavaScript: 270851
   Mustache: 59337
   HTML: 30446
   CSS: 11263
@@ -37,72 +37,72 @@ language:
   WebAssembly: 629
   Astro: 158
   Lua: 34
-totalBytes: 24619196
+totalBytes: 24700239
 recent:
   last30d:
-    since: 2026-11-07
+    since: 2026-11-08
     release: 100
-    mergedPR: 254
-    openPR: 61
-    closedIssue: 68
-    openIssue: 72
-    commit: 203
+    mergedPR: 262
+    openPR: 82
+    closedIssue: 71
+    openIssue: 69
+    commit: 220
   last60d:
-    since: 2026-10-08
+    since: 2026-10-09
     release: 100
-    mergedPR: 532
-    openPR: 90
-    closedIssue: 159
-    openIssue: 131
-    commit: 449
+    mergedPR: 539
+    openPR: 109
+    closedIssue: 160
+    openIssue: 128
+    commit: 466
   last90d:
-    since: 2026-09-08
+    since: 2026-09-09
     release: 100
-    mergedPR: 819
-    openPR: 108
-    closedIssue: 263
+    mergedPR: 829
+    openPR: 128
+    closedIssue: 266
     openIssue: 161
-    commit: 774
+    commit: 791
   last180d:
-    since: 2026-06-10
+    since: 2026-06-11
     release: 100
-    mergedPR: 1478
-    openPR: 124
+    mergedPR: 1489
+    openPR: 142
     closedIssue: 519
     openIssue: 187
-    commit: 1397
+    commit: 1414
   last360d:
-    since: 2025-12-12
+    since: 2025-12-13
     release: 100
-    mergedPR: 2787
-    openPR: 127
-    closedIssue: 974
+    mergedPR: 2804
+    openPR: 145
+    closedIssue: 976
     openIssue: 201
-    commit: 2708
+    commit: 2725
   last720d:
-    since: 2024-12-17
+    since: 2024-12-18
     release: 100
-    mergedPR: 4966
-    openPR: 127
-    closedIssue: 2067
+    mergedPR: 4975
+    openPR: 145
+    closedIssue: 2065
     openIssue: 225
-    commit: 4817
+    commit: 4820
 total:
-  release: 3235
-  mergedPR: 8485
-  openPR: 127
-  closedIssue: 5048
+  release: 3255
+  mergedPR: 8502
+  openPR: 145
+  closedIssue: 5052
   openIssue: 247
-  commit: 9118
+  commit: 9135
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-07T09:29:35Z
+collectedAt: 2026-12-08T13:28:39Z
 loc:
   TypeScript:
-    code: 692706
-    comments: 73964
-    blanks: 68171
-    files: 3872
+    code: 694913
+    comments: 74349
+    blanks: 68293
+    files: 3882
   Yaml:
     code: 26050
     comments: 70
@@ -114,15 +114,15 @@ loc:
     blanks: 2218
     files: 165
   Json:
-    code: 19923
+    code: 19933
     comments: 0
     blanks: 101
     files: 760
   JavaScript:
-    code: 7708
-    comments: 1630
-    blanks: 914
-    files: 221
+    code: 7844
+    comments: 1654
+    blanks: 918
+    files: 222
   Html:
     code: 1019
     comments: 7
@@ -190,8 +190,8 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 41318
-    blanks: 27003
+    comments: 41640
+    blanks: 27233
     files: 186
   Text:
     code: 0
@@ -199,11 +199,11 @@ loc:
     blanks: 2
     files: 29
 total:
-  code: 777036
-  comments: 118180
-  blanks: 100861
-  files: 5425
+  code: 779389
+  comments: 118911
+  blanks: 101217
+  files: 5436
 ---
 
 ---
-{"id":469523548,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4b_Fxc","tag_name":"@cloudflare/vite-plugin@1.72.1","target_commitish":"main","name":"@cloudflare/vite-plugin@1.72.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-04T17:58:28Z","updated_at":"2026-12-04T17:58:31Z","published_at":"2026-12-04T17:58:31Z","assets":[],"body":"### Patch Changes\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Bump `ws` to 8.23.1 to address GHSA-37g9-w4hg-h9qr\n\n  [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr) (high severity) reports a memory-exhaustion DoS in `ws@>=8.0.0 <8.23.0`: a malicious peer can flood the other side with ping frames while not reading, forcing it to buffer the automatic pong replies until the process runs out of memory. The plugin pins `ws` exactly, so this updates it to the patched 8.23.1.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Forward HTTP responses to rejected WebSocket upgrades in `vite dev` and `vite preview`\n\n  Previously, the connection could close before clients received an HTTP response. When Vite receives a rejection response from the local Workers runtime, it now sends the status code, headers, and body to the client before closing the connection.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Apply the headers of every `_headers` block for a repeated Workers Static Assets path\n\n  Workers Static Assets local development now merges repeated path blocks like production: repeated header names are combined in file order, and `!` unsets are applied before all assignments for that path, even when the unset appears in a later block.\n\n  When multiple distinct paths match a request, local development now applies those rules in sorted path-key order rather than file order, matching the production deploy pipeline. This also applies to the experimental `_headers` support in Vite dev, so it agrees with Vite preview.\n\n- [#17380](https://github.com/cloudflare/workers-sdk/pull/17380) [`f51bd35`](https://github.com/cloudflare/workers-sdk/commit/f51bd3575486d139f8bc135fbc1f352f6ac47a8a) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Update to the December 3 Workers SDK release\n\n  The plugin now uses Wrangler 4.171.0 (and requires at least that version as a peer dependency), Miniflare 5.20261201.0-beta with workerd 1.20261201.1, and `@cloudflare/workers-utils` 0.61.0. This brings in the 2026-12-01 compatibility date, local Workflow `create()` and `createBatch()` errors that match production, and the `Content-Encoding` and connection cleanup fixes for rejected WebSocket upgrades."}
+{"id":472131958,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4cJCl2","tag_name":"wrangler@4.171.1","target_commitish":"main","name":"wrangler@4.171.1","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-07T10:30:48Z","updated_at":"2026-12-07T10:31:54Z","published_at":"2026-12-07T10:31:54Z","assets":[],"body":"### Patch Changes\n\n- [#17344](https://github.com/cloudflare/workers-sdk/pull/17344) [`a23df62`](https://github.com/cloudflare/workers-sdk/commit/a23df6252a7866317f569b746f9de1fa2fcbddd4) Thanks [@edmundhung](https://github.com/edmundhung)! - Explain that Python and Rust Workers can't be set up automatically yet\n\n  Automatic setup now recognises a project whose `Cargo.toml` depends on the `worker` crate, or whose `pyproject.toml` depends on `workers-py`, and refuses it with a pointer to Wrangler or pywrangler. Previously, these projects got \"Could not detect a directory containing static files\", or were set up as a static site when they had an `index.html` folder.\n\n- [#16892](https://github.com/cloudflare/workers-sdk/pull/16892) [`08a05ac`](https://github.com/cloudflare/workers-sdk/commit/08a05ac52c85244dbb5c5cf12bc057355bf6e63a) Thanks [@edmundhung](https://github.com/edmundhung)! - Keep existing framework settings when autoconfig merges into a value set from a variable or a function call\n\n  Autoconfig used to replace such a value, dropping its settings. It now spreads it instead, so `vite: viteConfig` becomes `vite: { ...viteConfig, plugins: [...(viteConfig?.plugins ?? []), cloudflare()] }`.\n\n- [#17377](https://github.com/cloudflare/workers-sdk/pull/17377) [`ce261ba`](https://github.com/cloudflare/workers-sdk/commit/ce261ba7aa4a615e92368d780ef5dc9f021d6a6e) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-12-02\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.\n\n- [#17410](https://github.com/cloudflare/workers-sdk/pull/17410) [`cf49002`](https://github.com/cloudflare/workers-sdk/commit/cf49002afb4439475cdc864f589e5a9cddfd3aa1) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update `DEFAULT_COMPAT_DATE` to 2026-12-03\n\n  Use the bundled workerd release's compatibility date by default when scaffolding new projects or when no compatibility date is configured.\n\n- [#17377](https://github.com/cloudflare/workers-sdk/pull/17377) [`ce261ba`](https://github.com/cloudflare/workers-sdk/commit/ce261ba7aa4a615e92368d780ef5dc9f021d6a6e) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update dependencies of \"miniflare\", \"wrangler\"\n\n  The following dependency versions have been updated:\n\n  | Dependency                | From          | To            |\n  | ------------------------- | ------------- | ------------- |\n  | @cloudflare/workers-types | ^5.20261201.1 | ^5.20261202.1 |\n  | workerd                   | 1.20261201.1  | 1.20261202.1  |\n\n- [#17410](https://github.com/cloudflare/workers-sdk/pull/17410) [`cf49002`](https://github.com/cloudflare/workers-sdk/commit/cf49002afb4439475cdc864f589e5a9cddfd3aa1) Thanks [@dependabot](https://github.com/apps/dependabot)! - Update dependencies of \"miniflare\", \"wrangler\"\n\n  The following dependency versions have been updated:\n\n  | Dependency                | From          | To            |\n  | ------------------------- | ------------- | ------------- |\n  | @cloudflare/workers-types | ^5.20261202.1 | ^5.20261203.1 |\n  | workerd                   | 1.20261202.1  | 1.20261203.1  |\n\n- [#17386](https://github.com/cloudflare/workers-sdk/pull/17386) [`4e2992a`](https://github.com/cloudflare/workers-sdk/commit/4e2992a00ebaf2e3eff394de3449de7e79c9df37) Thanks [@NuroDev](https://github.com/NuroDev)! - Fix bundling of `node:_stream_wrap` with `nodejs_compat` when running Wrangler on Node.js 26\n\n  Node.js 26 no longer ships `_stream_wrap` as a built-in module, so Wrangler failed to build Workers that import it with `Could not resolve \"node:_stream_wrap\"`, even though the Workers runtime provides the module natively. Such Workers now build on every supported Node.js version.\n\n- [#17291](https://github.com/cloudflare/workers-sdk/pull/17291) [`ce6552d`](https://github.com/cloudflare/workers-sdk/commit/ce6552d5b710806745f8cf7b93d21d2b91773088) Thanks [@jamesopstad](https://github.com/jamesopstad)! - Prefer `CLOUDFLARE_COMPLIANCE_REGION` to the configured `complianceRegion` in the Cloudflare Vite and Vitest plugins, `@cloudflare/test-server` and `cf dev`\n\n  When `CLOUDFLARE_COMPLIANCE_REGION` and the `complianceRegion` in `cloudflare.config.ts` differed, remote bindings, tunnels and Containers failed with an error saying the region was set to different values. Other `cf` commands use the environment variable. It now takes precedence there too, including when `vite preview` or `@cloudflare/test-server` runs a build that recorded a different region.\n\n  Remote bindings sessions now authenticate in the same region they run in, and restart when it changes. That includes sessions started through Wrangler's API without `auth`.\n\n  `wrangler` commands, and Vitest plugin projects that use a Wrangler configuration file, still report an error when the regions differ.\n\n- [#17355](https://github.com/cloudflare/workers-sdk/pull/17355) [`f221203`](https://github.com/cloudflare/workers-sdk/commit/f2212032f9ffbc98146b240195b6d3a8256fa20c) Thanks [@penalosa](https://github.com/penalosa)! - Explain how to recover from resource name conflicts during deploy\n\n  If a Worker upload fails after provisioning a resource, the next deploy can hit a name conflict. The error now identifies the Worker, binding, and resource. It shows how to inspect the existing resource and configure the binding to use it or a new resource.\n\n- [#17378](https://github.com/cloudflare/workers-sdk/pull/17378) [`af45187`](https://github.com/cloudflare/workers-sdk/commit/af45187d071441c1413b29339f063cbb12b18b8a) Thanks [@Naapperas](https://github.com/Naapperas)! - Deploy Workflows with API tokens that can't read the account's workers.dev subdomain\n\n  A Worker that has Workflows and doesn't publish to workers.dev made `wrangler deploy` look up the account's workers.dev subdomain before deploying its Workflows. A token scoped to individual Workers can't read it, so the deploy failed with \"Authentication error [code: 10000]\" after uploading the Worker and before deploying its Workflows. Wrangler now carries on with the deploy when the token can't read the subdomain, as it already does for workers.dev URLs. The Workflows API creates the subdomain itself when the account doesn't have one.\n\n- Updated dependencies [[`ce261ba`](https://github.com/cloudflare/workers-sdk/commit/ce261ba7aa4a615e92368d780ef5dc9f021d6a6e), [`cf49002`](https://github.com/cloudflare/workers-sdk/commit/cf49002afb4439475cdc864f589e5a9cddfd3aa1), [`ce261ba`](https://github.com/cloudflare/workers-sdk/commit/ce261ba7aa4a615e92368d780ef5dc9f021d6a6e), [`cf49002`](https://github.com/cloudflare/workers-sdk/commit/cf49002afb4439475cdc864f589e5a9cddfd3aa1), [`45aebc1`](https://github.com/cloudflare/workers-sdk/commit/45aebc14319cfc40ae8d3601c9ee13334532af2a), [`55ea5b9`](https://github.com/cloudflare/workers-sdk/commit/55ea5b9d8598997bb2058f62f1ead78b81dc5529), [`ce6552d`](https://github.com/cloudflare/workers-sdk/commit/ce6552d5b710806745f8cf7b93d21d2b91773088)]:\n  - @cloudflare/workers-utils@0.62.0\n  - miniflare@5.20261203.0-beta"}
