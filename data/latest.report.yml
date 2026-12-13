@@ -7,7 +7,7 @@ about:
   latestVersion: "@cloudflare/vite-plugin@1.72.2"
   latestRelease: "@cloudflare/vite-plugin@1.72.2"
   latestPrerelease: "@cloudflare/vite-plugin@2.0.0-rc.10"
-  collectedAt: 2026-12-12T16:30:48Z
+  collectedAt: 2026-12-13T14:42:23Z
 timeline:
   created: 2021-11-10
   lastCommit: 2026-12-11
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-12-11
   lastPrerelease: 2026-12-07
 popularity:
-  star: 4809
-  watcher: 78
-  fork: 1694
+  star: 4812
+  watcher: 79
+  fork: 1696
   release: 3320
   contributor: 676
-  pullRequest: 10853
-  issue: 5330
+  pullRequest: 10866
+  issue: 5334
 language:
   TypeScript: 24909745
   JavaScript: 272896
@@ -40,63 +40,63 @@ language:
 totalBytes: 25311028
 recent:
   last30d:
-    since: 2026-11-12
+    since: 2026-11-13
     release: 100
-    mergedPR: 276
-    openPR: 104
-    closedIssue: 82
-    openIssue: 74
-    commit: 277
+    mergedPR: 261
+    openPR: 115
+    closedIssue: 77
+    openIssue: 76
+    commit: 210
   last60d:
-    since: 2026-10-13
+    since: 2026-10-14
     release: 100
-    mergedPR: 573
-    openPR: 121
-    closedIssue: 172
-    openIssue: 123
-    commit: 523
+    mergedPR: 563
+    openPR: 133
+    closedIssue: 169
+    openIssue: 122
+    commit: 469
   last90d:
-    since: 2026-09-13
+    since: 2026-09-14
     release: 100
-    mergedPR: 859
-    openPR: 139
-    closedIssue: 290
-    openIssue: 160
-    commit: 848
+    mergedPR: 854
+    openPR: 151
+    closedIssue: 287
+    openIssue: 164
+    commit: 781
   last180d:
-    since: 2026-06-15
+    since: 2026-06-16
     release: 100
-    mergedPR: 1525
-    openPR: 154
-    closedIssue: 541
-    openIssue: 186
-    commit: 1471
+    mergedPR: 1510
+    openPR: 166
+    closedIssue: 540
+    openIssue: 190
+    commit: 1427
   last360d:
-    since: 2025-12-17
+    since: 2025-12-18
     release: 100
-    mergedPR: 2831
-    openPR: 157
-    closedIssue: 1003
-    openIssue: 200
-    commit: 2782
+    mergedPR: 2819
+    openPR: 169
+    closedIssue: 997
+    openIssue: 204
+    commit: 2738
   last720d:
-    since: 2024-12-22
+    since: 2024-12-23
     release: 100
-    mergedPR: 5024
-    openPR: 157
-    closedIssue: 2093
-    openIssue: 223
-    commit: 4853
+    mergedPR: 5013
+    openPR: 169
+    closedIssue: 2091
+    openIssue: 227
+    commit: 4852
 total:
   release: 3320
   mergedPR: 8563
-  openPR: 157
+  openPR: 169
   closedIssue: 5086
-  openIssue: 244
+  openIssue: 248
   commit: 9192
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-12T16:31:21Z
+collectedAt: 2026-12-13T14:42:49Z
 loc:
   TypeScript:
     code: 709141
