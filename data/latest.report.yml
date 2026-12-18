@@ -2,33 +2,33 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: 298cfd5
+  head: b2bcd66
   archived: false
-  latestVersion: "wrangler@4.174.0"
-  latestRelease: "wrangler@4.174.0"
-  latestPrerelease: "@cloudflare/vite-plugin@2.0.0-rc.10"
-  collectedAt: 2026-12-16T16:18:46Z
+  latestVersion: "@cloudflare/playground-preview-worker@0.4.1"
+  latestRelease: "@cloudflare/playground-preview-worker@0.4.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-18T06:02:49Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-12-16
-  lastVersion: 2026-12-16
-  lastRelease: 2026-12-16
-  lastPrerelease: 2026-12-07
+  lastCommit: 2026-12-17
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
 popularity:
-  star: 4818
+  star: 4826
   watcher: 78
-  fork: 1701
-  release: 3340
-  contributor: 677
-  pullRequest: 10904
-  issue: 5357
+  fork: 1700
+  release: 3379
+  contributor: 678
+  pullRequest: 10928
+  issue: 5366
 language:
-  TypeScript: 25087103
-  JavaScript: 273865
+  TypeScript: 25048906
+  JavaScript: 273167
   Mustache: 59337
-  HTML: 30026
-  CSS: 11263
-  Python: 8157
+  HTML: 33126
+  CSS: 16342
+  Python: 8003
   Cap'n Proto: 6730
   Vue: 5566
   Dockerfile: 3011
@@ -37,117 +37,117 @@ language:
   WebAssembly: 629
   Astro: 158
   Lua: 34
-totalBytes: 25489355
+totalBytes: 25458485
 recent:
   last30d:
-    since: 2026-11-16
+    since: 2026-11-18
     release: 100
-    mergedPR: 283
-    openPR: 104
-    closedIssue: 82
-    openIssue: 80
-    commit: 251
+    mergedPR: 278
+    openPR: 107
+    closedIssue: 71
+    openIssue: 82
+    commit: 263
   last60d:
-    since: 2026-10-17
+    since: 2026-10-19
     release: 100
-    mergedPR: 576
-    openPR: 122
-    closedIssue: 172
-    openIssue: 120
-    commit: 510
+    mergedPR: 573
+    openPR: 126
+    closedIssue: 174
+    openIssue: 122
+    commit: 522
   last90d:
-    since: 2026-09-17
+    since: 2026-09-19
     release: 100
-    mergedPR: 860
-    openPR: 140
-    closedIssue: 293
-    openIssue: 169
-    commit: 822
+    mergedPR: 864
+    openPR: 144
+    closedIssue: 291
+    openIssue: 174
+    commit: 834
   last180d:
-    since: 2026-06-19
+    since: 2026-06-21
     release: 100
-    mergedPR: 1524
-    openPR: 155
-    closedIssue: 553
-    openIssue: 194
-    commit: 1468
+    mergedPR: 1532
+    openPR: 158
+    closedIssue: 555
+    openIssue: 199
+    commit: 1480
   last360d:
-    since: 2025-12-21
+    since: 2025-12-23
     release: 100
-    mergedPR: 2849
-    openPR: 158
-    closedIssue: 1009
-    openIssue: 208
-    commit: 2779
+    mergedPR: 2850
+    openPR: 161
+    closedIssue: 1008
+    openIssue: 212
+    commit: 2791
   last720d:
-    since: 2024-12-26
+    since: 2024-12-28
     release: 100
-    mergedPR: 5055
-    openPR: 158
-    closedIssue: 2107
-    openIssue: 231
-    commit: 4882
+    mergedPR: 5067
+    openPR: 161
+    closedIssue: 2108
+    openIssue: 236
+    commit: 4894
 total:
-  release: 3340
-  mergedPR: 8606
-  openPR: 158
-  closedIssue: 5105
-  openIssue: 252
-  commit: 9233
+  release: 3379
+  mergedPR: 8620
+  openPR: 161
+  closedIssue: 5109
+  openIssue: 257
+  commit: 9245
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-16T16:19:21Z
+collectedAt: 2026-12-18T06:03:14Z
 loc:
   TypeScript:
-    code: 714800
-    comments: 76279
-    blanks: 69445
-    files: 3928
+    code: 715593
+    comments: 76302
+    blanks: 69439
+    files: 3915
   Json:
-    code: 27623
+    code: 27405
     comments: 0
-    blanks: 101
-    files: 764
-  Tsx:
-    code: 26017
-    comments: 982
-    blanks: 2219
-    files: 165
+    blanks: 88
+    files: 760
   Yaml:
-    code: 25714
+    code: 25551
     comments: 72
-    blanks: 2012
+    blanks: 2010
     files: 2
+  Tsx:
+    code: 23824
+    comments: 858
+    blanks: 2036
+    files: 143
   JavaScript:
-    code: 8108
-    comments: 1676
-    blanks: 926
-    files: 233
+    code: 8074
+    comments: 1666
+    blanks: 923
+    files: 230
   Html:
-    code: 1006
+    code: 1101
     comments: 7
-    blanks: 10
-    files: 97
+    blanks: 9
+    files: 96
+  Css:
+    code: 884
+    comments: 6
+    blanks: 111
+    files: 13
   Mustache:
     code: 687
     comments: 1
     blanks: 117
     files: 1
-  Css:
-    code: 593
-    comments: 6
-    blanks: 72
-    files: 13
   Svg:
-    code: 472
+    code: 612
     comments: 11
-    blanks: 0
-    files: 27
+    blanks: 1
+    files: 32
   Python:
-    code: 174
+    code: 168
     comments: 18
-    blanks: 43
-    files: 16
+    blanks: 42
+    files: 15
   Jsx:
     code: 140
     comments: 0
@@ -190,20 +190,20 @@ loc:
     files: 4
   Markdown:
     code: 0
-    comments: 43446
-    blanks: 28222
-    files: 186
+    comments: 43898
+    blanks: 28421
+    files: 184
   Text:
     code: 0
     comments: 49
     blanks: 2
     files: 29
 total:
-  code: 806897
-  comments: 122675
-  blanks: 103364
-  files: 5496
+  code: 805602
+  comments: 123016
+  blanks: 103394
+  files: 5455
 ---
 
 ---
-{"id":477974353,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4cfU9R","tag_name":"@cloudflare/vite-plugin@1.72.2","target_commitish":"main","name":"@cloudflare/vite-plugin@1.72.2","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-11T09:52:35Z","updated_at":"2026-12-11T09:52:39Z","published_at":"2026-12-11T09:52:39Z","assets":[],"body":"### Patch Changes\n\n- [#17464](https://github.com/cloudflare/workers-sdk/pull/17464) [`89799bf`](https://github.com/cloudflare/workers-sdk/commit/89799bfa4fb303225030f7bf689d798aa6f97440) Thanks [@jamesopstad](https://github.com/jamesopstad)! - Recommend v1 releases instead of `latest` in the compatibility date warning\n\n  When the requested compatibility date is newer than the bundled runtime supports, the plugin suggests upgrading to a newer version from npm. It now looks up the `latest-1` dist tag instead of `latest`, which will point to v2. v2 reads `cloudflare.config.ts` instead of Wrangler configuration files, so v1 no longer tells you to upgrade to it.\n\n  v1 maintenance releases are now published under the `latest-1` dist tag, so `latest` stays reserved for v2.","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0}}
+{"id":486991247,"author":{"login":"workers-devprod","id":116369605,"node_id":"U_kgDOBu-oxQ","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOGW5OAc4dBuWP","tag_name":"@cloudflare/vite-plugin@1.72.3","target_commitish":"main","name":"@cloudflare/vite-plugin@1.72.3","draft":false,"immutable":true,"prerelease":false,"created_at":"2026-12-17T20:35:00Z","updated_at":"2026-12-17T20:35:04Z","published_at":"2026-12-17T20:35:04Z","assets":[],"body":"### Patch Changes\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Forward request headers as sent in the Vite plugin\n\n  Previously, `vite dev` and `vite preview` could add default `Accept`, `Accept-Language`, `Sec-Fetch-Mode` and `User-Agent` headers or add `Cache-Control: no-cache` and `Pragma: no-cache` to conditional requests. Workers now receive these headers as the client sent them, including any explicit `Sec-Fetch-Mode` value.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Fix `vite dev` failing when a Worker dependency imports a package directory with no `index.js`\n\n  Dependencies such as `superagent@4.1.0`, which calls `require('../..')`, made `vite dev` fail with `Could not resolve '../..'` during dependency optimization. Unless the optimizer already sets `mainFields`, Worker dependencies are now pre-bundled with the environment's `resolve.mainFields`, followed by `main` if it is missing.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Update to the third December 10 Workers SDK release\n\n  The plugin now uses Wrangler 4.174.0 (and requires at least that version as a peer dependency), Miniflare 5.20261210.0 with workerd 1.20261210.1, and `@cloudflare/workers-utils` 0.65.0. This brings in the 2026-12-10 default compatibility date, local Stream `clip()` and `generateToken()` options, local Explorer KV key metadata, R2 bulk deletes that report missing keys, local observability spans exported directly by workerd (while local observability is on, a streaming tail worker configured locally no longer receives `spanOpen` and `spanClose` events), stricter `send_email` address validation that matches production, and faster module rule matching for long paths.\n\n- [#17574](https://github.com/cloudflare/workers-sdk/pull/17574) [`3a0edad`](https://github.com/cloudflare/workers-sdk/commit/3a0edada85c5262c0637c31bf2979ba898dea212) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Update to the December 10 Workers SDK releases\n\n  The plugin now uses Wrangler 4.173.1 (and requires at least that version as a peer dependency), Miniflare 5.20261208.1 with workerd 1.20261208.1, and `@cloudflare/workers-utils` 0.64.0. This brings in the 2026-12-08 default compatibility date, local Artifacts management through the Local Explorer API and push, clone and fetch events, nested RPC namespaces on remote bindings, a fix for a host process crash when a refused WebSocket upgrade's connection is reset, and `send_email` messages with only `cc` or `bcc` recipients. Undici is now version 8, so Node.js 22.19.0 or later is required.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Update to the December 16 Workers SDK release\n\n  The plugin now uses Wrangler 4.175.0 (and requires at least that version as a peer dependency), Miniflare 5.20261210.1 with workerd 1.20261210.1, and `@cloudflare/workers-utils` 0.66.0. Miniflare now always allows same-host `/cdn-cgi/image/` sources alongside `allowed_origins`, matching production.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Fix `vite dev` with Vite 8 when a pre-bundled Worker dependency calls `require()` on an excluded package\n\n  A pre-bundled CommonJS dependency that called `require()` on a package listed in a Worker environment's `optimizeDeps.exclude` failed with \"Calling `require` for … in an environment that doesn't expose the `require` function\". These calls are now converted to imports, so they work as they did with Vite 7.\n\n  This covers excludes set in `environments.<name>.optimizeDeps.exclude` in the Vite config or added by plugins whose `config` hook runs before this plugin's.\n\n  An excluded package is now loaded and evaluated when the dependency that requires it loads, even if the `require()` call is inside `try`/`catch` or never runs, so an excluded package that is CommonJS, not installed, or throws when evaluated now makes `vite dev` fail. This only affects `vite dev` with Vite 8.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Deliver `import.meta.hot.send()` messages from requests that return an empty response body\n\n  During `vite dev`, messages that a Worker sends with `import.meta.hot.send()` while handling a request now reach the Vite dev server even when the response body is empty, such as `new Response(null)` or an empty `202`.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Stop restarting the dev server when the client's `index.html` changes\n\n  With Vite 8.2 or later, editing `index.html` restarted the dev server while Vite was reloading the page, and page loads during the restart could hang.\n\n  Editing `index.html` now only reloads the page.\n\n  A Worker that imports `index.html` still restarts the dev server when it changes.\n\n- [#17585](https://github.com/cloudflare/workers-sdk/pull/17585) [`3606405`](https://github.com/cloudflare/workers-sdk/commit/3606405a220f64797105ee4ca1cfc5e0fe49d5c7) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Surface the original error when a module fails to load with an error that can't be serialized\n\n  When a Vite plugin threw while transforming a module imported by a Worker, and the error had a property that can't be serialized as JSON, such as a circular reference, the Worker received `SyntaxError: Unexpected token 'T', \"TypeError:\"... is not valid JSON` instead of the original error. The plugin now drops the properties that can't be serialized, so the original error reaches the Worker.\n\n- [#17735](https://github.com/cloudflare/workers-sdk/pull/17735) [`0c512c9`](https://github.com/cloudflare/workers-sdk/commit/0c512c9f26c26a59751efba9bf84b98fed7be99e) Thanks [@workers-devprod](https://github.com/workers-devprod)! - Forward the Durable Object `[onHibernate]` lifecycle hook in Vite dev mode\n\n  Durable Object `[onHibernate]` hooks from `cloudflare:durable-objects` now run when the runtime evicts an idle instance during `vite dev`. The hook needs the `experimental` compatibility flag, because workerd only exposes `onHibernate` with it."}
