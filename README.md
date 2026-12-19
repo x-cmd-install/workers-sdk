@@ -14,13 +14,13 @@ x install workers-sdk
 
 ## Code insight
 
-Total: **804,328** lines of code across **5050** files in the top 5 languages.
+Total: **805,081** lines of code across **5052** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 715,593 | 76,302 | 69,439 | 3915 |
+| TypeScript | 716,344 | 76,366 | 69,494 | 3917 |
 | Json | 27,405 | 0 | 88 | 760 |
-| Yaml | 25,551 | 72 | 2,010 | 2 |
+| Yaml | 25,553 | 72 | 2,010 | 2 |
 | Tsx | 23,824 | 858 | 2,036 | 143 |
 | JavaScript | 8,074 | 1,666 | 923 | 230 |
 
@@ -33,26 +33,26 @@ Total: **804,328** lines of code across **5050** files in the top 5 languages.
 ## Release
 
 - **Latest**: `@cloudflare/playground-preview-worker@0.4.1` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-18
 
 ## Popularity
 
-- **Stars**: 4,826 · **Forks**: 1,700 · **Open issues**: 5,366 · **Contributors**: 678
+- **Stars**: 4,826 · **Forks**: 1,703 · **Open issues**: 5,371 · **Contributors**: 678
 
 ## Totals (cumulative)
 
-- **Releases**: 3379 · **Merged PRs**: 8620 · **Open PRs**: 161 · **Closed issues**: 5109 · **Open issues**: 257 · **Commits**: 9245
+- **Releases**: 3379 · **Merged PRs**: 8623 · **Open PRs**: 164 · **Closed issues**: 5112 · **Open issues**: 259 · **Commits**: 9248
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 100 | 278 | 107 | 71 | 82 | 263 |
-| last60d | 2026-10-19 | 100 | 573 | 126 | 174 | 122 | 522 |
-| 90d | 2026-09-19 | 100 | 864 | 144 | 291 | 174 | 834 |
-| last180d | 2026-06-21 | 100 | 1532 | 158 | 555 | 199 | 1480 |
-| 360d | 2025-12-23 | 100 | 2850 | 161 | 1008 | 212 | 2791 |
-| last720d | 2024-12-28 | 100 | 5067 | 161 | 2108 | 236 | 4894 |
+| 30d | 2026-11-19 | 100 | 262 | 109 | 70 | 86 | 266 |
+| last60d | 2026-10-20 | 100 | 566 | 130 | 172 | 124 | 525 |
+| 90d | 2026-09-20 | 100 | 864 | 148 | 292 | 176 | 837 |
+| last180d | 2026-06-22 | 100 | 1533 | 161 | 554 | 201 | 1483 |
+| 360d | 2025-12-24 | 100 | 2853 | 164 | 1011 | 214 | 2794 |
+| last720d | 2024-12-29 | 100 | 5070 | 164 | 2110 | 238 | 4897 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:03:19Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:19:39Z._
