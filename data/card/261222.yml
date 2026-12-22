@@ -1,0 +1,196 @@
+about:
+  description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
+  license: Apache-2.0
+  homepage: https://developers.cloudflare.com/workers/
+  head: 7a87ea8
+  archived: false
+  latestVersion: "wrangler@4.176.2"
+  latestRelease: "wrangler@4.176.2"
+  latestPrerelease: ""
+  collectedAt: 2026-12-22T07:25:38Z
+timeline:
+  created: 2021-11-10
+  lastCommit: 2026-12-21
+  lastVersion: 2026-12-21
+  lastRelease: 2026-12-21
+  lastPrerelease: 
+popularity:
+  star: 4837
+  watcher: 79
+  fork: 1711
+  release: 3411
+  contributor: 679
+  pullRequest: 10991
+  issue: 5380
+language:
+  TypeScript: 24482339
+  JavaScript: 244500
+  Mustache: 59337
+  HTML: 24260
+  CSS: 10852
+  Cap'n Proto: 6730
+  Dockerfile: 3011
+  Shell: 1789
+  Makefile: 1687
+  WebAssembly: 629
+  Python: 321
+  Lua: 34
+totalBytes: 24835489
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 100
+    mergedPR: 256
+    openPR: 124
+    closedIssue: 73
+    openIssue: 76
+    commit: 235
+  last60d:
+    since: 2026-10-23
+    release: 100
+    mergedPR: 569
+    openPR: 142
+    closedIssue: 176
+    openIssue: 117
+    commit: 504
+  last90d:
+    since: 2026-09-23
+    release: 100
+    mergedPR: 848
+    openPR: 154
+    closedIssue: 299
+    openIssue: 166
+    commit: 764
+  last180d:
+    since: 2026-06-25
+    release: 100
+    mergedPR: 1540
+    openPR: 170
+    closedIssue: 562
+    openIssue: 195
+    commit: 1462
+  last360d:
+    since: 2025-12-27
+    release: 100
+    mergedPR: 2881
+    openPR: 173
+    closedIssue: 1024
+    openIssue: 206
+    commit: 2822
+  last720d:
+    since: 2025-01-01
+    release: 100
+    mergedPR: 5091
+    openPR: 173
+    closedIssue: 2124
+    openIssue: 230
+    commit: 4918
+total:
+  release: 3411
+  mergedPR: 8651
+  openPR: 173
+  closedIssue: 5130
+  openIssue: 250
+  commit: 9276
+---
+path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
+collectedAt: 2026-12-22T07:26:02Z
+loc:
+  TypeScript:
+    code: 700022
+    comments: 74431
+    blanks: 67285
+    files: 3736
+  Json:
+    code: 26509
+    comments: 0
+    blanks: 32
+    files: 714
+  Tsx:
+    code: 23863
+    comments: 868
+    blanks: 2037
+    files: 140
+  Yaml:
+    code: 23633
+    comments: 72
+    blanks: 1874
+    files: 2
+  JavaScript:
+    code: 7693
+    comments: 1419
+    blanks: 838
+    files: 208
+  Html:
+    code: 876
+    comments: 7
+    blanks: 8
+    files: 88
+  Mustache:
+    code: 687
+    comments: 1
+    blanks: 117
+    files: 1
+  Css:
+    code: 578
+    comments: 5
+    blanks: 69
+    files: 12
+  Svg:
+    code: 477
+    comments: 11
+    blanks: 0
+    files: 29
+  Dockerfile:
+    code: 53
+    comments: 0
+    blanks: 14
+    files: 6
+  Sh:
+    code: 36
+    comments: 11
+    blanks: 15
+    files: 2
+  Sql:
+    code: 32
+    comments: 9
+    blanks: 1
+    files: 8
+  Makefile:
+    code: 29
+    comments: 2
+    blanks: 7
+    files: 1
+  WebAssembly:
+    code: 28
+    comments: 0
+    blanks: 0
+    files: 4
+  Toml:
+    code: 15
+    comments: 15
+    blanks: 7
+    files: 2
+  Python:
+    code: 12
+    comments: 0
+    blanks: 0
+    files: 3
+  Markdown:
+    code: 0
+    comments: 43890
+    blanks: 28446
+    files: 172
+  Text:
+    code: 0
+    comments: 49
+    blanks: 2
+    files: 29
+total:
+  code: 785482
+  comments: 120879
+  blanks: 100839
+  files: 5157
+---
+
+---
