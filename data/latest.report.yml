@@ -2,28 +2,28 @@ about:
   description: "⛅️ Home to Wrangler, the CLI for Cloudflare Workers®"
   license: Apache-2.0
   homepage: https://developers.cloudflare.com/workers/
-  head: 7a87ea8
+  head: ba7384c
   archived: false
-  latestVersion: "wrangler@4.176.2"
-  latestRelease: "wrangler@4.176.2"
+  latestVersion: "wrangler@4.177.0"
+  latestRelease: "wrangler@4.177.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T07:25:38Z
+  collectedAt: 2026-12-23T06:56:05Z
 timeline:
   created: 2021-11-10
-  lastCommit: 2026-12-21
-  lastVersion: 2026-12-21
-  lastRelease: 2026-12-21
+  lastCommit: 2026-12-22
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
   lastPrerelease: 
 popularity:
-  star: 4837
+  star: 4840
   watcher: 79
-  fork: 1711
-  release: 3411
-  contributor: 679
-  pullRequest: 10991
-  issue: 5380
+  fork: 1712
+  release: 3418
+  contributor: 680
+  pullRequest: 11007
+  issue: 5382
 language:
-  TypeScript: 24482339
+  TypeScript: 24520827
   JavaScript: 244500
   Mustache: 59337
   HTML: 24260
@@ -35,77 +35,77 @@ language:
   WebAssembly: 629
   Python: 321
   Lua: 34
-totalBytes: 24835489
+totalBytes: 24873977
 recent:
   last30d:
-    since: 2026-11-22
+    since: 2026-11-23
     release: 100
-    mergedPR: 256
-    openPR: 124
-    closedIssue: 73
-    openIssue: 76
-    commit: 235
+    mergedPR: 269
+    openPR: 112
+    closedIssue: 78
+    openIssue: 71
+    commit: 250
   last60d:
-    since: 2026-10-23
+    since: 2026-10-24
     release: 100
-    mergedPR: 569
-    openPR: 142
-    closedIssue: 176
-    openIssue: 117
-    commit: 504
+    mergedPR: 588
+    openPR: 130
+    closedIssue: 178
+    openIssue: 113
+    commit: 519
   last90d:
-    since: 2026-09-23
+    since: 2026-09-24
     release: 100
-    mergedPR: 848
-    openPR: 154
+    mergedPR: 851
+    openPR: 141
     closedIssue: 299
-    openIssue: 166
-    commit: 764
+    openIssue: 160
+    commit: 779
   last180d:
-    since: 2026-06-25
+    since: 2026-06-26
     release: 100
-    mergedPR: 1540
-    openPR: 170
-    closedIssue: 562
-    openIssue: 195
-    commit: 1462
+    mergedPR: 1552
+    openPR: 158
+    closedIssue: 564
+    openIssue: 192
+    commit: 1477
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 100
-    mergedPR: 2881
-    openPR: 173
-    closedIssue: 1024
-    openIssue: 206
-    commit: 2822
+    mergedPR: 2899
+    openPR: 161
+    closedIssue: 1027
+    openIssue: 203
+    commit: 2837
   last720d:
-    since: 2025-01-01
+    since: 2025-01-02
     release: 100
-    mergedPR: 5091
-    openPR: 173
-    closedIssue: 2124
-    openIssue: 230
-    commit: 4918
+    mergedPR: 5110
+    openPR: 161
+    closedIssue: 2127
+    openIssue: 227
+    commit: 4932
 total:
-  release: 3411
-  mergedPR: 8651
-  openPR: 173
-  closedIssue: 5130
-  openIssue: 250
-  commit: 9276
+  release: 3418
+  mergedPR: 8671
+  openPR: 161
+  closedIssue: 5136
+  openIssue: 246
+  commit: 9291
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/workers-sdk
-collectedAt: 2026-12-22T07:26:02Z
+collectedAt: 2026-12-23T06:56:30Z
 loc:
   TypeScript:
-    code: 700022
-    comments: 74431
-    blanks: 67285
-    files: 3736
+    code: 701067
+    comments: 74489
+    blanks: 67351
+    files: 3737
   Json:
-    code: 26509
+    code: 26462
     comments: 0
     blanks: 32
-    files: 714
+    files: 711
   Tsx:
     code: 23863
     comments: 868
@@ -178,8 +178,8 @@ loc:
     files: 3
   Markdown:
     code: 0
-    comments: 43890
-    blanks: 28446
+    comments: 43923
+    blanks: 28484
     files: 172
   Text:
     code: 0
@@ -187,10 +187,10 @@ loc:
     blanks: 2
     files: 29
 total:
-  code: 785482
-  comments: 120879
-  blanks: 100839
-  files: 5157
+  code: 786480
+  comments: 120970
+  blanks: 100943
+  files: 5155
 ---
 
 ---
