@@ -37,22 +37,22 @@ Total: **785,747** lines of code across **4798** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,842 · **Forks**: 1,711 · **Open issues**: 5,384 · **Contributors**: 681
+- **Stars**: 4,844 · **Forks**: 1,713 · **Open issues**: 5,388 · **Contributors**: 681
 
 ## Totals (cumulative)
 
-- **Releases**: 3419 · **Merged PRs**: 8678 · **Open PRs**: 159 · **Closed issues**: 5139 · **Open issues**: 245 · **Commits**: 9297
+- **Releases**: 3419 · **Merged PRs**: 8678 · **Open PRs**: 160 · **Closed issues**: 5138 · **Open issues**: 250 · **Commits**: 9297
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 100 | 268 | 110 | 76 | 70 | 256 |
-| last60d | 2026-10-25 | 100 | 582 | 128 | 177 | 112 | 525 |
-| 90d | 2026-09-25 | 100 | 843 | 138 | 297 | 160 | 785 |
-| last180d | 2026-06-27 | 100 | 1558 | 156 | 566 | 191 | 1483 |
-| 360d | 2025-12-29 | 100 | 2905 | 159 | 1029 | 201 | 2843 |
-| last720d | 2025-01-03 | 100 | 5115 | 159 | 2128 | 226 | 4937 |
+| 30d | 2026-11-25 | 100 | 257 | 110 | 72 | 69 | 256 |
+| last60d | 2026-10-26 | 100 | 569 | 129 | 176 | 116 | 525 |
+| 90d | 2026-09-26 | 100 | 839 | 139 | 292 | 165 | 785 |
+| last180d | 2026-06-28 | 100 | 1551 | 157 | 563 | 196 | 1483 |
+| 360d | 2025-12-30 | 100 | 2901 | 160 | 1026 | 206 | 2843 |
+| last720d | 2025-01-04 | 100 | 5115 | 160 | 2125 | 231 | 4935 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T07:20:02Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:25Z._
