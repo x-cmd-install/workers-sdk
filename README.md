@@ -33,26 +33,26 @@ Total: **785,747** lines of code across **4798** files in the top 5 languages.
 ## Release
 
 - **Latest**: `@cloudflare/vite-plugin@1.72.4` (2026-12-23)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 4,854 · **Forks**: 1,716 · **Open issues**: 5,395 · **Contributors**: 681
+- **Stars**: 4,856 · **Forks**: 1,716 · **Open issues**: 5,400 · **Contributors**: 681
 
 ## Totals (cumulative)
 
-- **Releases**: 3419 · **Merged PRs**: 8679 · **Open PRs**: 165 · **Closed issues**: 5140 · **Open issues**: 255 · **Commits**: 9298
+- **Releases**: 3419 · **Merged PRs**: 8684 · **Open PRs**: 155 · **Closed issues**: 5139 · **Open issues**: 261 · **Commits**: 9303
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 100 | 230 | 110 | 59 | 71 | 197 |
-| last60d | 2026-10-29 | 100 | 534 | 133 | 157 | 116 | 464 |
-| 90d | 2026-09-29 | 100 | 806 | 144 | 278 | 158 | 724 |
-| last180d | 2026-07-01 | 100 | 1523 | 162 | 560 | 201 | 1446 |
-| 360d | 2026-01-02 | 100 | 2901 | 165 | 1026 | 211 | 2812 |
-| last720d | 2025-01-07 | 100 | 5099 | 165 | 2118 | 235 | 4930 |
+| 30d | 2026-11-29 | 100 | 223 | 104 | 57 | 74 | 202 |
+| last60d | 2026-10-30 | 100 | 527 | 130 | 155 | 120 | 469 |
+| 90d | 2026-09-30 | 100 | 800 | 137 | 271 | 161 | 729 |
+| last180d | 2026-07-02 | 100 | 1524 | 152 | 557 | 207 | 1451 |
+| 360d | 2026-01-03 | 100 | 2906 | 155 | 1023 | 217 | 2817 |
+| last720d | 2025-01-08 | 100 | 5096 | 155 | 2114 | 241 | 4927 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:43:24Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:53:10Z._
