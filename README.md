@@ -37,22 +37,22 @@ Total: **786,075** lines of code across **4800** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,858 · **Forks**: 1,719 · **Open issues**: 5,404 · **Contributors**: 683
+- **Stars**: 4,868 · **Forks**: 1,721 · **Open issues**: 5,406 · **Contributors**: 683
 
 ## Totals (cumulative)
 
-- **Releases**: 3419 · **Merged PRs**: 8690 · **Open PRs**: 153 · **Closed issues**: 5141 · **Open issues**: 263 · **Commits**: 9309
+- **Releases**: 3419 · **Merged PRs**: 8690 · **Open PRs**: 155 · **Closed issues**: 5142 · **Open issues**: 264 · **Commits**: 9309
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 100 | 219 | 104 | 56 | 76 | 208 |
-| last60d | 2026-10-31 | 100 | 532 | 130 | 156 | 122 | 475 |
-| 90d | 2026-10-01 | 100 | 795 | 135 | 266 | 162 | 735 |
-| last180d | 2026-07-03 | 100 | 1523 | 150 | 556 | 209 | 1457 |
-| 360d | 2026-01-04 | 100 | 2912 | 153 | 1024 | 219 | 2823 |
-| last720d | 2025-01-09 | 100 | 5096 | 153 | 2115 | 243 | 4923 |
+| 30d | 2026-12-01 | 100 | 209 | 105 | 52 | 76 | 208 |
+| last60d | 2026-11-01 | 100 | 519 | 131 | 155 | 120 | 475 |
+| 90d | 2026-10-02 | 100 | 778 | 136 | 256 | 164 | 735 |
+| last180d | 2026-07-04 | 100 | 1523 | 152 | 554 | 210 | 1457 |
+| 360d | 2026-01-05 | 100 | 2903 | 155 | 1024 | 220 | 2823 |
+| last720d | 2025-01-10 | 100 | 5086 | 155 | 2110 | 243 | 4909 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:39:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:39:04Z._
