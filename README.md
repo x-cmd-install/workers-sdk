@@ -37,22 +37,22 @@ Total: **787,479** lines of code across **4800** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,875 · **Forks**: 1,727 · **Open issues**: 5,410 · **Contributors**: 683
+- **Stars**: 4,885 · **Forks**: 1,732 · **Open issues**: 5,412 · **Contributors**: 683
 
 ## Totals (cumulative)
 
-- **Releases**: 3419 · **Merged PRs**: 8691 · **Open PRs**: 155 · **Closed issues**: 5143 · **Open issues**: 267 · **Commits**: 9310
+- **Releases**: 3419 · **Merged PRs**: 8691 · **Open PRs**: 158 · **Closed issues**: 5143 · **Open issues**: 269 · **Commits**: 9310
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 100 | 202 | 103 | 50 | 77 | 209 |
-| last60d | 2026-11-02 | 100 | 507 | 129 | 154 | 122 | 476 |
-| 90d | 2026-10-03 | 100 | 776 | 136 | 255 | 167 | 736 |
-| last180d | 2026-07-05 | 100 | 1516 | 152 | 552 | 213 | 1458 |
-| 360d | 2026-01-06 | 100 | 2894 | 155 | 1022 | 223 | 2824 |
-| last720d | 2025-01-11 | 100 | 5085 | 155 | 2110 | 246 | 4903 |
+| 30d | 2026-12-03 | 100 | 194 | 102 | 46 | 73 | 209 |
+| last60d | 2026-11-03 | 100 | 490 | 130 | 149 | 123 | 476 |
+| 90d | 2026-10-04 | 100 | 771 | 139 | 254 | 169 | 736 |
+| last180d | 2026-07-06 | 100 | 1508 | 155 | 551 | 215 | 1458 |
+| 360d | 2026-01-07 | 100 | 2887 | 158 | 1018 | 225 | 2824 |
+| last720d | 2025-01-12 | 100 | 5084 | 158 | 2109 | 248 | 4903 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for workers-sdk lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:02:29Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:30:56Z._
